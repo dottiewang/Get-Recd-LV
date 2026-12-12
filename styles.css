@@ -35,6 +35,7 @@ body{
 .contact input,.contact textarea{width:100%;padding:0.5rem;margin-top:0.25rem;border-radius:6px;border:1px solid rgba(0,0,0,0.08);background:transparent;color:var(--text)}
 .form-actions{display:flex;gap:1rem;align-items:center;margin-top:1rem}
 .site-footer{padding:1rem 0;border-top:1px solid rgba(0,0,0,0.06);margin-top:2rem;text-align:center;color:var(--muted)}
+.site-footer a{color:inherit}
 
 @media(prefers-reduced-motion: no-preference){
   .btn{transition:transform .18s ease, box-shadow .18s ease}
